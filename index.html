@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form</title>
+</head>
+<body>
+    <h1>Form</h1>
+    <h2>Form elementi</h2>
+        <p>Formalar tashkil qilish <strong>form</strong> elementi yordamida amalga oshiriladi va biz uning umumiy ko'rinishi bilan tanishib chiqamiz.</p>
+        <h2>Input elementi</h2>
+        <p><strong>Input</strong>-elementidan biz foydalanuvchidan biror-bir malumot olish va biror elementni qidirish uchun foydalanamiz</p>
+        <h3>Input turlari:</h3>
+        <ul>
+            <li>Text</li>
+            <li>Number</li>
+            <li>Email</li>
+            <li>password</li>
+            <li>date</li>
+            <li>time</li>
+            <li>url</li>
+            <li>file</li>
+            <li>checkbox ...</li>
+        </ul>
+        <h3>Inputni labelga bog'lash</h3>
+        <p>Inputni label bilan bog'lash uchun labelga <i>for</i> atributi va <strong>input</strong> ga <i>id</i> atributini bir xil qilib belgilashimiz kerak.</p>
+        <h2>Ro'yhatdan o'tish</h2>
+        <form action="https://echo.htmlacademy.ru" method="POST" target="_blank">
+            <label for="ism-input">Ismingiz</label> <br>
+            <input id="ism-input" name="ism" type="text" placeholder="Ismingizni kiriting" required> <br> <br>
+            <label for="email-input">Email</label> <br>
+            <input id="email-input" name="email" type="email" placeholder="Emailingizni kiriting" required> <br><br>
+            <label for="password-input">Parol</label> <br>
+            <input id="password-input"  name="password" type="password" placeholder="Parolingizni kiriting" required> <br> <br>
+            <button type="submit">Yuborish</button>
+        </form>
+</body>
+</html>
